@@ -15,9 +15,17 @@ button {
     border: none;
 }
 
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2); /* Adds a subtle shadow for depth */
+    max-width: 500px; /* Sets a maximum width for the card */
+    margin: auto; /* Centers the card horizontally */
+    text-align: center;
+    font-family: arial;
+    /* Other styling properties like border-radius, background-color, etc. */
+  }
+
 .container {
-    background-color:aqua;
-    width: 100%;
-    height: 100vh;
-    
+padding: 10px;
+
 }
+  
