@@ -1,4 +1,5 @@
 from flask import Flask, render_template    
+import pandas as pd
 import yfinance as yf
 
 def get_stock_data(ticker):
@@ -12,11 +13,14 @@ def get_stock_data(ticker):
         info = stock.info
 
         stock_info[tick]=info.get("currentPrice")
+        
+        # detail_df.add(info)
        
         price_list.append(info.get("currentPrice"))
+        detail_df=pd.DataFrame({'ticker':tick,'price':price_list})
+       
     
-    print(price_list)
-    print(stock_info)
+    print(detail_df)
 
     return stock_info
     
